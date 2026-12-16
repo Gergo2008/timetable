@@ -1,1 +1,1 @@
-https://orarendzskb.netlify.app
+https://time-table-gergo.netlify.app/
